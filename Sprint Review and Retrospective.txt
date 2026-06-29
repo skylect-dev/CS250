@@ -1,0 +1,64 @@
+Sprint Review and Retrospective
+ChadaTech – SNHU Travel Project
+Prepared by: Nicholas Meacham, Scrum Master
+Date: June 28, 2026
+
+Introduction
+This document summarizes the Scrum-Agile development of the SNHU Travel niche vacation booking feature. Over five weeks, our team utilized the Scrum framework to deliver a functional MVP. This report addresses the six required areas: roles, user stories, interruptions, communication, organizational tools, and process evaluation.
+
+Applying Roles
+Each role contributed uniquely to the project's success:
+- Product Owner (Christy): Owned the vision and prioritized the backlog. She translated stakeholder needs into six user stories (Modules 3-5) and made critical scope decisions, such as confirming real-world destination requirements, which prevented significant rework.
+- Scrum Master (Ron): Facilitated all Scrum events and removed blockers. He established the team charter (Module 2) and ensured Daily Scrums remained focused. He successfully escalated the image-path issue in Module 5 for rapid resolution.
+- Developer (Nicky): Implemented the software increments. She built the Top Five Destination List (Module 3) and updated the Slide Show control (Module 5) to reflect the "detox/wellness" pivot, ensuring all resources were correctly bundled into executable JARs.
+- Tester (Brian): Defined and executed test cases. He mapped tests directly to acceptance criteria (Module 4) and validated the Slide Show updates (Module 5), catching case-sensitivity issues early to reduce defect leakage.
+- Stakeholder (Amanda): Provided business priorities and reviewed increments. Her feedback confirmed that the pivot aligned with SNHU Travel’s market strategy, validating the team's delivery of value.
+
+Completing User Stories
+The Scrum-Agile approach facilitated completion through incremental delivery and clear acceptance criteria. In Module 3, we defined stories in the "As a [user], I want [goal] so that [benefit]" format. For example, the "Personalized Destination Recommendations" story required specific profile fields and ranking logic, providing the developer with a concrete target and the tester with a verification checklist. In Module 4, the tester used these criteria to create binary pass/fail tests for the "Vacation Type Filter." By Module 5, the developer delivered the "Top 10 Destinations List" as a functional Slide Show. By defining a "Definition of Done" (compilable code, passed tests, and stakeholder acceptance), we ensured that stories were fully completed rather than just partially coded.
+
+Handling Interruptions
+A major interruption occurred in Module 5 when the Product Owner pivoted the project focus to "detox and wellness" travel. Scrum supported this change through:
+1. Backlog Reprioritization: The PO immediately re-ordered the backlog to focus on the new content.
+2. Sprint Goal Protection: The team adapted the current sprint goal to "deliver detox/wellness slideshow," preserving the existing UI framework to minimize code churn.
+3. Rapid Clarification: The developer received new acceptance criteria within hours, allowing the tester to update checklists immediately.
+4. Transparent Communication: The Daily Scrum surfaced a technical blocker (image path mismatch) immediately, allowing for a same-day fix.
+In a Waterfall model, this pivot would have required a formal change request and likely delayed the project by weeks; in Scrum, it was absorbed within the sprint.
+
+Communication
+Effective communication was maintained through three key examples:
+1. Developer Email (Module 5): A time-boxed email requested specific priority orders and branding rules for the pivot. This converted ambiguity into actionable items with a clear deadline.
+2. Daily Scrum Blocker Report (Module 5): The developer reported a broken image link in under 30 seconds, stating the problem, cause, and action plan. This allowed the tester to validate the fix immediately.
+3. Sprint Review Demo (Module 5): The developer demonstrated the working Slide Show to the stakeholder. This made progress visible and allowed for real-time feedback on the new wellness content.
+
+Organizational Tools
+The team utilized several tools to maintain transparency:
+- Task Board: A visual "Information Radiator" (To Do, In Progress, In Test, Done) made work visible to all roles and served as a reference during Daily Scrums.
+- Product Backlog: A prioritized list with story point estimates allowed the PO to reorder requirements in minutes during the pivot.
+- Sprint Burndown Chart: Tracked daily progress, providing early warnings when the image path issue threatened the sprint goal.
+- Jira: Centralized the backlog, sprint board, and issue workflows, automating notifications for the tester and providing dashboards for sprint health.
+These tools were anchored by Scrum events: Planning populated the board, Daily Scrums referenced the burndown, and the Retrospective used velocity charts to identify process improvements.
+
+Evaluating Agile Process
+Pros of the Scrum-Agile Approach:
+1. Adaptability: The detox/wellness pivot was absorbed without derailing the timeline.
+2. Continuous Value: The stakeholder saw working increments at the end of every sprint.
+3. Transparency: The task board and Sprint Reviews provided real-time visibility into progress.
+4. Quality: Integrated testing caught defects like the image path issue early.
+
+Cons of the Scrum-Agile Approach:
+1. Meeting Overhead: Frequent ceremonies required a significant time commitment, occasionally interrupting deep-work cycles.
+2. Pivot Complexity: The rapid content overhaul required high-intensity coordination to keep the UI consistent.
+3. Estimation Challenges: New requirements during the pivot made story point estimation difficult, leading to "best-guess" estimates.
+
+Best Approach Determination
+Scrum-Agile was the best approach for the SNHU Travel project due to its inherent volatility. A Waterfall approach would have locked requirements early, making the pivot expensive and slow. Scrum allowed the team to absorb change within a single sprint, maintain a prioritized backlog, and deliver a functional, stakeholder-approved increment on schedule.
+
+Conclusion
+The SNHU Travel project demonstrated that Scrum-Agile delivers value quickly and builds team cohesion. Key success factors included a committed Product Owner, a facilitating Scrum Master, and a developer/tester loop that prioritized early validation. The primary improvement for future sprints will be tighter sprint-goal framing in Daily Scrums.
+
+References
+Atlassian. (2025). What is Jira? https://www.atlassian.com/software/jira/guides/getting-started/what-is-jira
+Digital.ai. (2024). 17th State of Agile report. https://digital.ai/resource-center/analyst-reports/state-of-agile-report/
+Project Management Institute. (2024). Pulse of the Profession 2024. https://www.pmi.org/learning/thought-leadership/pulse
+Scrum Alliance. (2024). Acceptance criteria: What it is and how to write it. https://resources.scrumalliance.org/Article/acceptance-criteria
